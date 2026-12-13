@@ -1,0 +1,1 @@
+Keep all examples synthetic. Preserve the complete ordered route, hard constraints, independent validator and explicit approval boundary. Never infer a diagnosis or clinical protocol. Run python -m unittest -v before release. Rebuild benchmark files after any scheduling change, review results and update all reported numbers.
